@@ -1,0 +1,30 @@
+# Dependencies & build output (regenerated — never commit)
+node_modules
+dist
+
+# Secrets / environment (defensive — none exist today)
+.env
+.env.*
+*.local
+*.pem
+*.key
+credentials.json
+
+# Logs
+*.log
+
+# In-house only — testing harness & its artifacts (not needed to run the app)
+.browser-test/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local-only project notes
+CLAUDE.md
